@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>DevOps Control Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="dashboard">
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">Docker Project 2</p>
+                <h1>DevOps Control Center</h1>
+                <p class="subtitle">
+                    Tableau de bord d’une application web conteneurisée.
+                </p>
+            </div>
+
+            <div class="global-status">
+                <span class="status-dot"></span>
+                <span id="global-status-text">Système opérationnel</span>
+            </div>
+        </header>
+
+        <section class="cards">
+            <article class="card">
+                <p class="card-label">Nom du projet</p>
+                <h2>DevOps Control Center</h2>
+                <p>Application web évolutive orientée DevOps.</p>
+            </article>
+
+            <article class="card">
+                <p class="card-label">Version</p>
+                <h2 id="project-version">1.0.0</h2>
+                <p>Première version Docker Compose.</p>
+            </article>
+
+            <article class="card">
+                <p class="card-label">Technologie</p>
+                <h2>Docker Compose</h2>
+                <p>Orchestration locale du service web.</p>
+            </article>
+
+            <article class="card">
+                <p class="card-label">Conteneur</p>
+                <h2 id="container-status">En cours d’exécution</h2>
+                <p id="container-message">
+                    Le service web répond normalement.
+                </p>
+            </article>
+        </section>
+
+        <section class="activity-panel">
+            <div>
+                <p class="card-label">Dernière vérification</p>
+                <h2 id="last-check">Aucune vérification effectuée</h2>
+            </div>
+
+            <button id="refresh-button" type="button">
+                Actualiser le statut
+            </button>
+        </section>
+
+        <section class="terminal">
+            <div class="terminal-header">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <pre id="terminal-output">$ docker compose status
+Service web : prêt
+Port : 8080
+État : opérationnel</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+services:
+  web:
+    build:
+      context: .
+    container_name: devops-control-center
+    ports:
+      - "8080:80"
+    restart: unless-stopped
