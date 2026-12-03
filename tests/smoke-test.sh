@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-BASE_URL="http://localhost:8080"
+BASE_URL="http://localhost:9999"
 
 echo "Starting smoke tests..."
 
